@@ -10,6 +10,7 @@ namespace casa02
     {
         static void Main(string[] args)
         {
+            Console.WriteLine("hola, github");
         }
     }
 }
